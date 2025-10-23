@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>SkidHub</title>
+    <style>
+        body {
+            background-color: #111;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: start;
+            min-height: 100vh;
+        }
+        header {
+            width: 100%;
+            padding: 20px 0;
+            text-align: center;
+            font-size: 2em;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        /* Style for the title with half orange and half black */
+        .title {
+            font-size: 2em;
+        }
+        .title span {
+            display: inline-block;
+        }
+        .title .orange {
+            color: orange;
+        }
+        .title .black {
+            color: black;
+        }
+        .content {
+            margin-top: 50px;
+            width: 80%;
+            max-width: 600px;
+            text-align: center;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 15px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 5px;
+            background-color: #333;
+            color: #fff;
+        }
+        input[type="text"]:disabled {
+            background-color: #444;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="title">
+            <span class="orange">Skid</span><span class="black">Hub</span>
+        </div>
+    </header>
+    <div class="content">
+        <input type="text" value="rtf this skid" readonly disabled />
+    </div>
+</body>
+</html>
